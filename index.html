@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krish Sharma | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#top" class="logo">Krish Sharma</a>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#sports">Sports</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero container">
+            <div class="hero-text">
+                <p class="small-heading">HELLO, I'M</p>
+                <h1>Krish Sharma</h1>
+                <h2 class="changing-text">Computer Science Student</h2>
+                <p>I am learning web development and Python, and I enjoy combining technology with teamwork, creativity, and sports.</p>
+                <a href="#contact" class="button">Contact Me</a>
+            </div>
+            <div class="hero-image">
+                <img src="profile-photo.jpeg" alt="Profile photograph of Krish Sharma">
+            </div>
+        </section>
+        <section class="section" id="about">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-intro">I am a computer science student interested in technology, problem-solving, and learning new skills. Along with academics, sports have helped me develop discipline, teamwork, and determination.</p>
+            </div>
+        </section>
+        <section class="section light-section" id="skills">
+            <div class="container">
+                <h2 class="section-title">My Skills</h2>
+                <div class="card-grid skills-grid">
+                    <div class="card">
+                        <h3>HTML</h3>
+                        <p>Beginner</p>
+                    </div>
+                    <div class="card">
+                        <h3>CSS</h3>
+                        <p>Beginner</p>
+                    </div>
+                    <div class="card">
+                        <h3>Python</h3>
+                        <p>Basic</p>
+                    </div>
+                    <div class="card">
+                        <h3>Teamwork</h3>
+                        <p>Developed through team sports</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section" id="sports">
+            <div class="container">
+                <h2 class="section-title">Sports & Achievements</h2>
+                <div class="card-grid">
+                    <div class="card sport-card">
+                        <p class="card-label">FOOTBALL</p>
+                        <h3>National Level Player – U-16</h3>
+                        <p>Played football at the national level in the Under-16 category.</p>
+                    </div>
+                    <div class="card sport-card">
+                        <p class="card-label">BASKETBALL</p>
+                        <h3>Cluster Player</h3>
+                        <p>Represented at the cluster level in basketball.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="section light-section" id="projects">
+            <div class="container">
+                <h2 class="section-title">My Projects</h2>
+                <div class="card-grid">
+                    <div class="card project-card">
+                        <h3>Swasthya 360</h3>
+                        <p>A working prototype that helps users understand and manage health information after hospital discharge.</p>
+                        <span class="tag">HTML · CSS · Python</span>
+                    </div>
+                    <div class="card project-card">
+                        <h3>Personal Portfolio</h3>
+                        <p>A responsive website created to present my profile, skills, sports achievements, and projects.</p>
+                        <span class="tag">HTML · CSS</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section" id="contact">
+            <div class="container contact-container">
+                <h2 class="section-title">Contact Me</h2>
+                <form>
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Write your message" required></textarea>
+
+                    <button class="button" type="submit">Send Message</button>
+                    <p class="form-note">This is a demonstration form and does not send messages.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>© 2026 Krish Sharma</p>
+            <a href="#top">Back to Top ↑</a>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,354 @@
+/* Basic styles */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+}
+
+body {
+    margin: 0;
+    font-family: "Roboto", Arial, sans-serif;
+    color: #263747;
+    background-color: #ffffff;
+    line-height: 1.6;
+}
+
+.container {
+    width: 88%;
+    max-width: 68rem;
+    margin: 0 auto;
+}
+
+/* Header: Flexbox */
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: #1b2f43;
+    padding: 1rem 0;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo {
+    color: white;
+    font-size: 1.25rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 0.45rem 0.65rem;
+    border-radius: 0.3rem;
+    transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #162432;
+}
+
+/* Hero: Flexbox */
+.hero {
+    min-height: 29rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+.hero-text {
+    flex: 1;
+    animation: fade-in 0.8s ease both;
+}
+
+.small-heading, .card-label {
+    color: #233e56;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.12rem;
+}
+
+.hero h1 {
+    color: #224160;
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    line-height: 1.1;
+    margin: 0.4rem 0;
+}
+
+.hero h2 {
+    font-size: 1.25rem;
+    margin: 0.7rem 0;
+}
+
+.changing-text {
+    animation: text-colour 4s infinite alternate;
+}
+
+.hero-text > p:not(.small-heading) {
+    max-width: 36rem;
+    color: #537390;
+    margin-bottom: 1.5rem;
+}
+
+.hero-image {
+    flex: 0 1 18rem;
+    animation: fade-in 1s ease both;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    max-height: 23rem;
+    object-fit: cover;
+    object-position: center top;
+    border: 0.3rem solid #e5edf4;
+    border-radius: 0.6rem;
+    box-shadow: 0 0.4rem 1rem rgba(20, 55, 85, 0.12);
+}
+
+/* Buttons and hover effects */
+.button {
+    display: inline-block;
+    border: 0;
+    border-radius: 0.35rem;
+    padding: 0.7rem 1.2rem;
+    background-color: #283f56;
+    color: white;
+    text-decoration: none;
+    font: inherit;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.button:hover {
+    background-color: #314f6b;
+    transform: translateY(-0.15rem);
+}
+
+/* Common section styles */
+.section {
+    padding: 3.5rem 0;
+}
+
+.light-section {
+    background-color: #f2f6fa;
+}
+
+.section-title {
+    margin: 0 0 1.5rem;
+    text-align: center;
+    color: #203143;
+    font-size: 2rem;
+}
+
+.section-intro {
+    max-width: 48rem;
+    margin: 0 auto;
+    text-align: center;
+    color: #596b7b;
+}
+
+/* CSS Grid for skill, sports and project cards */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.2rem;
+}
+
+.skills-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.card {
+    padding: 1.4rem;
+    background-color: white;
+    border: 1px solid #d9e2ea;
+    border-radius: 0.5rem;
+    box-shadow: 0 0.2rem 0.7rem rgba(20, 55, 85, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-0.25rem);
+    box-shadow: 0 0.5rem 1rem rgba(20, 55, 85, 0.12);
+}
+
+.card h3 {
+    color: #28425c;
+    margin: 0.3rem 0 0.5rem;
+}
+
+.card p {
+    color: #596b7b;
+    margin-bottom: 0;
+}
+
+.card-label {
+    margin: 0;
+}
+
+.tag {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.25rem 0.6rem;
+    color: #243a50;
+    background-color: #e5edf4;
+    border-radius: 1rem;
+    font-size: 0.8rem;
+}
+
+/* Contact form */
+.contact-container {
+    max-width: 38rem;
+}
+
+form {
+    padding: 1.5rem;
+    border: 1px solid #d9e2ea;
+    border-radius: 0.5rem;
+    background-color: white;
+}
+
+label {
+    display: block;
+    margin: 0.8rem 0 0.3rem;
+    font-weight: 500;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 0.7rem;
+    border: 1px solid #b9c8d6;
+    border-radius: 0.3rem;
+    font: inherit;
+}
+
+input:focus, textarea:focus {
+    outline: 2px solid #a9c6df;
+    border-color: #174a7e;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.form-note {
+    color: #687887;
+    font-size: 0.8rem;
+}
+
+/* Footer */
+footer {
+    padding: 1rem 0;
+    color: white;
+    background-color: #243648;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-content p {
+    margin: 0;
+}
+
+.footer-content a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Keyframe animations */
+@keyframes fade-in {
+    from {
+        opacity: 0;
+        transform: translateY(0.8rem);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes text-colour {
+    from { color: #174a7e; }
+    to { color: #4786b8; }
+}
+
+/* Tablet layout */
+@media (max-width: 52rem) {
+    .nav-container {
+        flex-direction: column;
+    }
+
+    .hero {
+        gap: 2rem;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile layout */
+@media (max-width: 38rem) {
+    .container {
+        width: 90%;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 0.9rem;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 1.5rem;
+    }
+
+    .hero-image {
+        width: min(70%, 16rem);
+        flex-basis: auto;
+    }
+
+    .hero-text > p:not(.small-heading) {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .card-grid, .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 2.5rem 0;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 0.4rem;
+    }
+}
